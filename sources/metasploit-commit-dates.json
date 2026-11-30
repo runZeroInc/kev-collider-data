@@ -1339,6 +1339,7 @@
   "modules/exploits/multi/http/atlassian_confluence_rce_cve_2023_22515.rb": "2023-10-16T19:50:18.000Z",
   "modules/exploits/multi/http/atlassian_confluence_rce_cve_2023_22527.rb": "2024-01-22T22:06:29.000Z",
   "modules/exploits/multi/http/atlassian_confluence_rce_cve_2024_21683.rb": "2024-07-09T19:19:15.000Z",
+  "modules/exploits/multi/http/atlassian_confluence_rce_cve_2026_90436.rb": "2026-11-17T19:07:04.000Z",
   "modules/exploits/multi/http/atlassian_confluence_unauth_backup.rb": "2023-11-22T03:14:27.000Z",
   "modules/exploits/multi/http/atlassian_confluence_webwork_ognl_injection.rb": "2021-10-14T21:17:54.000Z",
   "modules/exploits/multi/http/atlassian_crowd_pdkinstall_plugin_upload_rce.rb": "2021-07-30T17:07:12.000Z",
