@@ -57,6 +57,7 @@
   "modules/auxiliary/admin/http/manageengine_pmp_privesc.rb": "2014-11-08T11:28:04.000Z",
   "modules/auxiliary/admin/http/mantisbt_password_reset.rb": "2017-07-09T00:14:21.000Z",
   "modules/auxiliary/admin/http/mutiny_frontend_read_delete.rb": "2013-05-15T14:02:25.000Z",
+  "modules/auxiliary/admin/http/nacos_auth_bypass.rb": "2026-07-03T20:55:25.000Z",
   "modules/auxiliary/admin/http/netflow_file_download.rb": "2014-11-30T00:12:37.000Z",
   "modules/auxiliary/admin/http/netgear_auth_download.rb": "2016-02-03T23:57:48.000Z",
   "modules/auxiliary/admin/http/netgear_pnpx_getsharefolderlist_auth_bypass.rb": "2021-09-16T17:30:08.000Z",
