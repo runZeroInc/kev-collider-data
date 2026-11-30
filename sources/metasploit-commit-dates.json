@@ -1243,6 +1243,7 @@
   "modules/exploits/linux/ssh/ibm_drm_a3user.rb": "2020-04-22T05:17:34.000Z",
   "modules/exploits/linux/ssh/mercurial_ssh_exec.rb": "2017-04-18T20:33:23.000Z",
   "modules/exploits/linux/ssh/microfocus_obr_shrboadmin.rb": "2021-04-23T08:00:06.000Z",
+  "modules/exploits/linux/ssh/openssh_musl_crypt_bypass.rb": "2026-11-06T16:59:05.000Z",
   "modules/exploits/linux/ssh/solarwinds_lem_exec.rb": "2017-03-23T09:49:31.000Z",
   "modules/exploits/linux/ssh/ssh_erlangotp_rce.rb": "2025-04-18T20:18:46.000Z",
   "modules/exploits/linux/ssh/symantec_smg_ssh.rb": "2012-09-05T18:21:10.000Z",

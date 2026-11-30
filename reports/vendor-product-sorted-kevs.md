@@ -1,6 +1,6 @@
 # KEV Vulnerabilities by Vendor and Product
 
-Generated: 2026-11-25T15:53:58Z
+Generated: 2026-11-30T15:08:17Z
 
 One row per vendor/product pair, with product names normalized via `bin/product-aliases.json`. Sorted by KEV count (highest first), then by most recent date added.
 
@@ -32,6 +32,7 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Google | Chromium | 8 | 2026-11-10 | 0 | CVE-2026-125350 |
 | Apple | macOS | 8 | 2026-08-18 | 0 | CVE-2026-65400 |
 | Apple | iOS | 8 | 2022-12-14 | 0 | CVE-2022-42856 |
+| Mitel | MiCollab | 7 | 2026-11-25 | 2 | CVE-2026-133324 |
 | Fortinet | Multiple Products | 7 | 2026-10-16 | 1 | CVE-2025-61624 |
 | Citrix | NetScaler ADC and NetScaler Gateway | 7 | 2026-08-26 | 3 | CVE-2026-8452 |
 | Ivanti | Endpoint Manager Mobile (EPMM) | 7 | 2026-05-07 | 1 | CVE-2026-6973 |
@@ -50,6 +51,7 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Zoho | ManageEngine | 6 | 2023-03-07 | 2 | CVE-2022-28810 |
 | Cisco | IOS XR | 6 | 2022-05-23 | 0 | CVE-2022-20821 |
 | Mozilla | Firefox and Thunderbird | 6 | 2022-05-23 | 0 | CVE-2019-11708 |
+| Drupal | Core | 5 | 2026-11-27 | 1 | CVE-2026-136716 |
 | Adobe | Commerce and Magento Open Source | 5 | 2026-10-27 | 0 | CVE-2026-48356 |
 | Plex | Media Server | 5 | 2026-10-20 | 0 | CVE-2026-96656 |
 | MikroTik | RouterOS | 5 | 2026-09-25 | 0 | CVE-2026-67279 |
@@ -63,7 +65,7 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Zyxel | Multiple Firewalls | 5 | 2024-12-03 | 1 | CVE-2024-11667 |
 | Mozilla | Firefox | 5 | 2024-10-15 | 1 | CVE-2024-9680 |
 | Cisco | Small Business RV160, RV260, RV340, and RV345 Series Routers | 5 | 2022-03-03 | 0 | CVE-2022-20708 |
-| Drupal | Core | 4 | 2026-11-24 | 1 | CVE-2026-132165 |
+| OSGeo | GeoServer | 4 | 2026-11-27 | 0 | CVE-2026-129243 |
 | BerriAI | LiteLLM | 4 | 2026-11-18 | 0 | CVE-2026-40217 |
 | ConnectWise | ScreenConnect | 4 | 2026-09-11 | 2 | CVE-2026-84869 |
 | JFrog | Artifactory | 4 | 2026-09-11 | 0 | CVE-2026-42018 |
@@ -94,6 +96,7 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Accellion | FTA | 4 | 2021-11-03 | 4 | CVE-2021-27104 |
 | Citrix | Application Delivery Controller (ADC), Gateway, and SD-WAN WANOP Appliance | 4 | 2021-11-03 | 1 | CVE-2020-8196 |
 | Microsoft | Open Management Infrastructure (OMI) | 4 | 2021-11-03 | 1 | CVE-2021-38649 |
+| Danfoss | AK-SM 800A Series | 3 | 2026-11-25 | 0 | CVE-2025-41450 |
 | Check Point | Multiple Products | 3 | 2026-11-13 | 0 | CVE-2026-123039 |
 | Ivanti | Connect Secure | 3 | 2026-10-30 | 0 | CVE-2026-118527 |
 | PHP Group | PHP | 3 | 2026-10-26 | 1 | CVE-2026-109619 |
@@ -160,7 +163,6 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | GitLab | Community and Enterprise Editions | 2 | 2026-02-03 | 1 | CVE-2021-39935 |
 | WatchGuard | Firebox | 2 | 2025-12-19 | 1 | CVE-2025-14733 |
 | Gladinet | CentreStack and Triofox | 2 | 2025-12-15 | 0 | CVE-2025-14611 |
-| OSGeo | GeoServer | 2 | 2025-12-11 | 0 | CVE-2025-58360 |
 | OpenPLC | ScadaBR | 2 | 2025-12-03 | 0 | CVE-2021-26828 |
 | CWP | Control Web Panel | 2 | 2025-11-04 | 0 | CVE-2025-48703 |
 | Kentico | Xperience CMS | 2 | 2025-10-20 | 0 | CVE-2025-2747 |
@@ -186,7 +188,6 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Microsoft | Outlook | 2 | 2025-02-06 | 0 | CVE-2024-21413 |
 | Paessler | PRTG Network Monitor | 2 | 2025-02-04 | 0 | CVE-2018-9276 |
 | BeyondTrust | Privileged Remote Access (PRA) and Remote Support (RS) | 2 | 2025-01-13 | 0 | CVE-2024-12686 |
-| Mitel | MiCollab | 2 | 2025-01-07 | 2 | CVE-2024-55550 |
 | Cleo | Multiple Products | 2 | 2024-12-17 | 2 | CVE-2024-55956 |
 | CyberPersons | CyberPanel | 2 | 2024-12-04 | 2 | CVE-2024-51378 |
 | Atlassian | Jira Server and Data Center | 2 | 2024-11-12 | 0 | CVE-2021-26086 |
@@ -241,6 +242,8 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Trend Micro | Apex One, Apex One as a Service, and Worry-Free Business Security | 2 | 2021-11-03 | 0 | CVE-2021-36742 |
 | Unraid | Unraid | 2 | 2021-11-03 | 0 | CVE-2020-5849 |
 | vBulletin | vBulletin | 2 | 2021-11-03 | 0 | CVE-2020-17496 |
+| Hewlett Packard Enterprise (HPE) | Juniper Session Smart Conductor and Session Smart Router | 1 | 2026-11-25 | 0 | CVE-2026-103406 |
+| Vates | Xen Orchestra | 1 | 2026-11-25 | 0 | CVE-2026-133469 |
 | Idunno | AntiCsrf | 1 | 2026-11-24 | 0 | CVE-2026-131914 |
 | Optimizely | Web Experimentation | 1 | 2026-11-24 | 0 | CVE-2026-132224 |
 | N-able | MailAssure | 1 | 2026-11-23 | 0 | CVE-2026-134624 |
