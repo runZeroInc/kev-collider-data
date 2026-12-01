@@ -1,6 +1,6 @@
 # KEV Vulnerabilities by Vendor and Product
 
-Generated: 2026-11-30T21:19:14Z
+Generated: 2026-12-01T14:49:35Z
 
 One row per vendor/product pair, with product names normalized via `bin/product-aliases.json`. Sorted by KEV count (highest first), then by most recent date added.
 
@@ -141,6 +141,7 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | IBM | Data Risk Manager | 3 | 2021-11-03 | 0 | CVE-2020-4430 |
 | SaltStack | Salt | 3 | 2021-11-03 | 0 | CVE-2020-16846 |
 | SonicWall | SonicWall Email Security | 3 | 2021-11-03 | 3 | CVE-2021-20023 |
+| Rejetto | HTTP File Server (HFS) | 2 | 2026-11-30 | 0 | CVE-2026-61500 |
 | Broadcom | VMware vCenter | 2 | 2026-11-20 | 1 | CVE-2026-123890 |
 | IBM | Aspera Faspex | 2 | 2026-11-09 | 1 | CVE-2026-123218 |
 | GitLab | Community Edition and Enterprise Edition | 2 | 2026-10-29 | 0 | CVE-2026-97229 |
@@ -242,6 +243,7 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Trend Micro | Apex One, Apex One as a Service, and Worry-Free Business Security | 2 | 2021-11-03 | 0 | CVE-2021-36742 |
 | Unraid | Unraid | 2 | 2021-11-03 | 0 | CVE-2020-5849 |
 | vBulletin | vBulletin | 2 | 2021-11-03 | 0 | CVE-2020-17496 |
+| TYPO3 | TYPO3 CMS | 1 | 2026-11-30 | 0 | CVE-2026-125160 |
 | Hewlett Packard Enterprise (HPE) | Juniper Session Smart Conductor and Session Smart Router | 1 | 2026-11-25 | 0 | CVE-2026-103406 |
 | Vates | Xen Orchestra | 1 | 2026-11-25 | 0 | CVE-2026-133469 |
 | Idunno | AntiCsrf | 1 | 2026-11-24 | 0 | CVE-2026-131914 |
@@ -597,7 +599,6 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | PHP | PHP | 1 | 2022-03-25 | 0 | CVE-2012-1823 |
 | QNAP Systems | Helpdesk | 1 | 2022-03-25 | 0 | CVE-2020-2506 |
 | Quest | KACE System Management Appliance | 1 | 2022-03-25 | 1 | CVE-2018-11138 |
-| Rejetto | HTTP File Server (HFS) | 1 | 2022-03-25 | 0 | CVE-2014-6287 |
 | Sitecore | XP | 1 | 2022-03-25 | 1 | CVE-2021-42237 |
 | Sophos | SG UTM | 1 | 2022-03-25 | 0 | CVE-2020-25223 |
 | TP-Link | Multiple Archer Devices | 1 | 2022-03-25 | 0 | CVE-2015-3035 |
