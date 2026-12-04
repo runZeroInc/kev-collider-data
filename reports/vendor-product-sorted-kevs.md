@@ -1,6 +1,6 @@
 # KEV Vulnerabilities by Vendor and Product
 
-Generated: 2026-12-02T15:23:56Z
+Generated: 2026-12-04T15:39:00Z
 
 One row per vendor/product pair, with product names normalized via `bin/product-aliases.json`. Sorted by KEV count (highest first), then by most recent date added.
 
@@ -243,6 +243,7 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Trend Micro | Apex One, Apex One as a Service, and Worry-Free Business Security | 2 | 2021-11-03 | 0 | CVE-2021-36742 |
 | Unraid | Unraid | 2 | 2021-11-03 | 0 | CVE-2020-5849 |
 | vBulletin | vBulletin | 2 | 2021-11-03 | 0 | CVE-2020-17496 |
+| Acronis | Acronis Backup | 1 | 2026-12-03 | 0 | CVE-2026-87887 |
 | TYPO3 | TYPO3 CMS | 1 | 2026-11-30 | 0 | CVE-2026-125160 |
 | Hewlett Packard Enterprise (HPE) | Juniper Session Smart Conductor and Session Smart Router | 1 | 2026-11-25 | 0 | CVE-2026-103406 |
 | Vates | Xen Orchestra | 1 | 2026-11-25 | 0 | CVE-2026-133469 |
