@@ -1,26 +1,26 @@
 # KEV Vulnerabilities by Vendor and Product
 
-Generated: 2026-12-04T15:39:00Z
+Generated: 2026-12-12T19:44:15Z
 
 One row per vendor/product pair, with product names normalized via `bin/product-aliases.json`. Sorted by KEV count (highest first), then by most recent date added.
 
 | Vendor | Product | KEV Count | Latest Date Added | Ransomware KEVs | Most Recently Added CVE |
 | --- | --- | ---: | --- | ---: | --- |
-| Microsoft | Windows | 175 | 2026-10-13 | 49 | CVE-2026-96951 |
+| Microsoft | Windows | 176 | 2026-12-10 | 49 | CVE-2026-105519 |
 | Apple | Multiple Products | 55 | 2026-11-04 | 0 | CVE-2024-27834 |
 | Google | Chromium V8 | 41 | 2026-09-09 | 0 | CVE-2026-87491 |
 | Microsoft | Internet Explorer | 36 | 2026-05-20 | 6 | CVE-2010-0806 |
+| Linux | Kernel | 33 | 2026-12-09 | 2 | CVE-2026-52910 |
 | Adobe | Flash Player | 33 | 2024-09-17 | 5 | CVE-2014-0502 |
-| Linux | Kernel | 32 | 2026-10-28 | 2 | CVE-2026-46300 |
 | Microsoft | Office | 30 | 2026-11-10 | 3 | CVE-2026-124194 |
 | Microsoft | Win32k | 25 | 2023-06-22 | 11 | CVE-2016-0165 |
 | Adobe | Acrobat and Reader | 21 | 2026-05-20 | 2 | CVE-2009-3459 |
 | Cisco | IOS and IOS XE | 21 | 2025-09-29 | 0 | CVE-2025-20352 |
-| Microsoft | Exchange Server | 18 | 2026-04-13 | 14 | CVE-2023-21529 |
+| Microsoft | Exchange Server | 19 | 2026-12-07 | 14 | CVE-2026-145693 |
 | Synacor | Zimbra Collaboration Suite (ZCS) | 17 | 2026-08-21 | 5 | CVE-2026-73570 |
 | Adobe | ColdFusion | 16 | 2026-07-07 | 3 | CVE-2026-48282 |
 | Microsoft | SharePoint | 15 | 2026-09-25 | 8 | CVE-2026-65660 |
-| Palo Alto Networks | PAN-OS | 13 | 2026-10-14 | 6 | CVE-2026-0322 |
+| Palo Alto Networks | PAN-OS | 14 | 2026-12-10 | 6 | CVE-2026-0342 |
 | Samsung | Mobile Devices | 13 | 2025-11-10 | 0 | CVE-2025-21042 |
 | Cisco | IOS | 12 | 2026-07-13 | 0 | CVE-2008-4128 |
 | Oracle | WebLogic Server | 12 | 2026-06-01 | 2 | CVE-2024-21182 |
@@ -51,6 +51,7 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Zoho | ManageEngine | 6 | 2023-03-07 | 2 | CVE-2022-28810 |
 | Cisco | IOS XR | 6 | 2022-05-23 | 0 | CVE-2022-20821 |
 | Mozilla | Firefox and Thunderbird | 6 | 2022-05-23 | 0 | CVE-2019-11708 |
+| JetBrains | TeamCity | 5 | 2026-12-10 | 4 | CVE-2026-136858 |
 | Drupal | Core | 5 | 2026-11-27 | 1 | CVE-2026-136716 |
 | Adobe | Commerce and Magento Open Source | 5 | 2026-10-27 | 0 | CVE-2026-48356 |
 | Plex | Media Server | 5 | 2026-10-20 | 0 | CVE-2026-96656 |
@@ -65,12 +66,13 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Zyxel | Multiple Firewalls | 5 | 2024-12-03 | 1 | CVE-2024-11667 |
 | Mozilla | Firefox | 5 | 2024-10-15 | 1 | CVE-2024-9680 |
 | Cisco | Small Business RV160, RV260, RV340, and RV345 Series Routers | 5 | 2022-03-03 | 0 | CVE-2022-20708 |
+| Meta Platforms | WhatsApp | 4 | 2026-12-09 | 0 | CVE-2026-23871 |
+| Microsoft | .NET Framework | 4 | 2026-12-09 | 1 | CVE-2026-142748 |
 | OSGeo | GeoServer | 4 | 2026-11-27 | 0 | CVE-2026-129243 |
 | BerriAI | LiteLLM | 4 | 2026-11-18 | 0 | CVE-2026-40217 |
 | ConnectWise | ScreenConnect | 4 | 2026-09-11 | 2 | CVE-2026-84869 |
 | JFrog | Artifactory | 4 | 2026-09-11 | 0 | CVE-2026-42018 |
 | PaperCut | NG/MF | 4 | 2026-08-31 | 1 | CVE-2026-82078 |
-| JetBrains | TeamCity | 4 | 2026-08-05 | 4 | CVE-2026-63077 |
 | Oracle | E-Business Suite | 4 | 2026-07-15 | 3 | CVE-2026-46817 |
 | SimpleHelp | SimpleHelp | 4 | 2026-06-29 | 3 | CVE-2026-48558 |
 | SolarWinds | Serv-U | 4 | 2026-06-05 | 1 | CVE-2026-28318 |
@@ -96,6 +98,7 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Accellion | FTA | 4 | 2021-11-03 | 4 | CVE-2021-27104 |
 | Citrix | Application Delivery Controller (ADC), Gateway, and SD-WAN WANOP Appliance | 4 | 2021-11-03 | 1 | CVE-2020-8196 |
 | Microsoft | Open Management Infrastructure (OMI) | 4 | 2021-11-03 | 1 | CVE-2021-38649 |
+| Cisco | Secure Email Gateway | 3 | 2026-12-09 | 0 | CVE-2026-131530 |
 | Danfoss | AK-SM 800A Series | 3 | 2026-11-25 | 0 | CVE-2025-41450 |
 | Check Point | Multiple Products | 3 | 2026-11-13 | 0 | CVE-2026-123039 |
 | Ivanti | Connect Secure | 3 | 2026-10-30 | 0 | CVE-2026-118527 |
@@ -113,14 +116,12 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Sangoma | FreePBX | 3 | 2026-02-03 | 0 | CVE-2025-64328 |
 | Fortinet | FortiWeb | 3 | 2025-11-18 | 0 | CVE-2025-58034 |
 | Dassault Systèmes | DELMIA Apriso | 3 | 2025-10-28 | 0 | CVE-2025-6205 |
-| Meta Platforms | WhatsApp | 3 | 2025-09-02 | 0 | CVE-2025-55177 |
 | CrushFTP | CrushFTP | 3 | 2025-07-22 | 1 | CVE-2025-54309 |
 | Rails | Ruby on Rails | 3 | 2025-07-07 | 0 | CVE-2019-5418 |
 | TeleMessage | TM SGNL | 3 | 2025-07-01 | 0 | CVE-2025-48928 |
 | VMware | ESXi | 3 | 2025-03-04 | 3 | CVE-2025-22225 |
 | SonicWall | SonicOS | 3 | 2025-02-18 | 3 | CVE-2024-53704 |
 | Apache | OFBiz | 3 | 2025-02-04 | 0 | CVE-2024-45195 |
-| Microsoft | .NET Framework | 3 | 2025-02-04 | 0 | CVE-2024-29059 |
 | Qlik | Sense | 3 | 2025-01-13 | 3 | CVE-2023-48365 |
 | Palo Alto Networks | Expedition | 3 | 2024-11-14 | 0 | CVE-2024-9465 |
 | ImageMagick | ImageMagick | 3 | 2024-09-09 | 0 | CVE-2016-3714 |
@@ -141,18 +142,19 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | IBM | Data Risk Manager | 3 | 2021-11-03 | 0 | CVE-2020-4430 |
 | SaltStack | Salt | 3 | 2021-11-03 | 0 | CVE-2020-16846 |
 | SonicWall | SonicWall Email Security | 3 | 2021-11-03 | 3 | CVE-2021-20023 |
+| F5 | BIG-IP APM | 2 | 2026-12-09 | 0 | CVE-2026-145717 |
+| Ping Identity | PingIDM | 2 | 2026-12-04 | 0 | CVE-2026-80326 |
 | Rejetto | HTTP File Server (HFS) | 2 | 2026-11-30 | 0 | CVE-2026-61500 |
 | Broadcom | VMware vCenter | 2 | 2026-11-20 | 1 | CVE-2026-123890 |
 | IBM | Aspera Faspex | 2 | 2026-11-09 | 1 | CVE-2026-123218 |
 | GitLab | Community Edition and Enterprise Edition | 2 | 2026-10-29 | 0 | CVE-2026-97229 |
 | Ahsay | AhsayCBS | 2 | 2026-10-14 | 0 | CVE-2026-105134 |
-| Cisco | Secure Email Gateway | 2 | 2026-10-14 | 0 | CVE-2026-76519 |
 | Zammad GmbH | Zammad | 2 | 2026-10-02 | 0 | CVE-2026-102490 |
 | WSO2 | Multiple Products | 2 | 2026-09-24 | 1 | CVE-2026-5430 |
 | Google | Pixel | 2 | 2026-09-16 | 0 | CVE-2026-58704 |
 | Microsoft | SQL Server | 2 | 2026-08-26 | 1 | CVE-2019-1068 |
 | TrueConf | Server | 2 | 2026-08-20 | 0 | CVE-2026-72530 |
-| Metabase | Metabase | 2 | 2026-08-11 | 0 | CVE-2026-72898 |
+| Metabase | Metabase | 2 | 2026-08-11 | 1 | CVE-2026-72898 |
 | Cisco | Secure Firewall Management Center (FMC) | 2 | 2026-07-29 | 2 | CVE-2026-20316 |
 | Fortinet | FortiSandbox | 2 | 2026-07-16 | 0 | CVE-2026-39808 |
 | Cisco | Unified Communications Manager | 2 | 2026-06-25 | 0 | CVE-2026-20230 |
@@ -243,6 +245,10 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Trend Micro | Apex One, Apex One as a Service, and Worry-Free Business Security | 2 | 2021-11-03 | 0 | CVE-2021-36742 |
 | Unraid | Unraid | 2 | 2021-11-03 | 0 | CVE-2020-5849 |
 | vBulletin | vBulletin | 2 | 2021-11-03 | 0 | CVE-2020-17496 |
+| Vite | Vite | 1 | 2026-12-11 | 0 | CVE-2026-140097 |
+| Fortinet | FortiAnalyzer and FortiManager | 1 | 2026-12-10 | 0 | CVE-2026-147577 |
+| F5 | AI Guardrails and Red Team | 1 | 2026-12-09 | 0 | CVE-2026-144435 |
+| Microsoft | Azure API Management (APIM) | 1 | 2026-12-04 | 0 | CVE-2026-139934 |
 | Acronis | Acronis Backup | 1 | 2026-12-03 | 0 | CVE-2026-87887 |
 | TYPO3 | TYPO3 CMS | 1 | 2026-11-30 | 0 | CVE-2026-125160 |
 | Hewlett Packard Enterprise (HPE) | Juniper Session Smart Conductor and Session Smart Router | 1 | 2026-11-25 | 0 | CVE-2026-103406 |
@@ -280,7 +286,6 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | ProFTPD | ProFTPD | 1 | 2026-10-08 | 0 | CVE-2015-3306 |
 | Strapi | Strapi | 1 | 2026-10-08 | 0 | CVE-2023-22894 |
 | Fortinet | FortiMail | 1 | 2026-10-01 | 0 | CVE-2026-104286 |
-| F5 | BIG-IP APM | 1 | 2026-09-22 | 0 | CVE-2026-94127 |
 | Zyxel | GS1900 Series Switches | 1 | 2026-09-21 | 0 | CVE-2026-7273 |
 | Acronis | Backup | 1 | 2026-09-16 | 0 | CVE-2026-87886 |
 | Cisco | Secure Firewall Management Center (FMC) and Security Cloud Control (SCC) Firewall Management | 1 | 2026-09-09 | 0 | CVE-2026-20079 |
