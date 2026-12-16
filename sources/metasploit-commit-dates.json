@@ -838,6 +838,7 @@
   "modules/exploits/linux/http/eramba_rce.rb": "2025-03-13T11:34:50.000Z",
   "modules/exploits/linux/http/esva_exec.rb": "2012-08-21T11:25:03.000Z",
   "modules/exploits/linux/http/eyesofnetwork_autodiscovery_rce.rb": "2020-02-19T14:33:04.000Z",
+  "modules/exploits/linux/http/f5_bigip_apm_oauth_rce_cve_2026_94127.rb": "2026-11-09T21:27:21.000Z",
   "modules/exploits/linux/http/f5_bigip_tmui_rce_cve_2020_5902.rb": "2023-11-01T20:54:47.000Z",
   "modules/exploits/linux/http/f5_bigip_tmui_rce_cve_2023_46747.rb": "2023-10-30T22:57:38.000Z",
   "modules/exploits/linux/http/f5_icall_cmd.rb": "2015-11-09T13:10:54.000Z",

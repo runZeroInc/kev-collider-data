@@ -1,13 +1,13 @@
 # KEV Vulnerabilities by Vendor and Product
 
-Generated: 2026-12-16T15:02:49Z
+Generated: 2026-12-16T21:23:25Z
 
 One row per vendor/product pair, with product names normalized via `bin/product-aliases.json`. Sorted by KEV count (highest first), then by most recent date added.
 
 | Vendor | Product | KEV Count | Latest Date Added | Ransomware KEVs | Most Recently Added CVE |
 | --- | --- | ---: | --- | ---: | --- |
 | Microsoft | Windows | 176 | 2026-12-10 | 49 | CVE-2026-105519 |
-| Apple | Multiple Products | 55 | 2026-11-04 | 0 | CVE-2024-27834 |
+| Apple | Multiple Products | 57 | 2026-12-16 | 0 | CVE-2022-32793 |
 | Google | Chromium V8 | 41 | 2026-09-09 | 0 | CVE-2026-87491 |
 | Microsoft | Internet Explorer | 36 | 2026-05-20 | 6 | CVE-2010-0806 |
 | Linux | Kernel | 33 | 2026-12-09 | 2 | CVE-2026-52910 |
@@ -27,11 +27,12 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | SAP | NetWeaver | 11 | 2026-11-20 | 2 | CVE-2025-42884 |
 | Qualcomm | Multiple Chipsets | 11 | 2026-03-03 | 0 | CVE-2026-21385 |
 | Apple | iOS, iPadOS, and macOS | 11 | 2025-08-21 | 0 | CVE-2025-43300 |
+| Google | Chromium | 9 | 2026-12-16 | 0 | CVE-2024-3157 |
 | Fortinet | FortiOS | 9 | 2026-07-27 | 6 | CVE-2025-68686 |
 | VMware | vCenter Server | 9 | 2024-11-20 | 3 | CVE-2024-38813 |
-| Google | Chromium | 8 | 2026-11-10 | 0 | CVE-2026-125350 |
 | Apple | macOS | 8 | 2026-08-18 | 0 | CVE-2026-65400 |
 | Apple | iOS | 8 | 2022-12-14 | 0 | CVE-2022-42856 |
+| Apache | Tomcat | 7 | 2026-12-16 | 1 | CVE-2023-45648 |
 | Mitel | MiCollab | 7 | 2026-11-25 | 2 | CVE-2026-133324 |
 | Fortinet | Multiple Products | 7 | 2026-10-16 | 1 | CVE-2025-61624 |
 | Citrix | NetScaler ADC and NetScaler Gateway | 7 | 2026-08-26 | 3 | CVE-2026-8452 |
@@ -41,16 +42,17 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Cisco | Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD) | 7 | 2024-10-24 | 3 | CVE-2024-20481 |
 | Oracle | Java SE | 7 | 2022-03-28 | 4 | CVE-2013-2465 |
 | Ivanti | Pulse Connect Secure | 7 | 2021-11-03 | 2 | CVE-2021-22900 |
+| Zyxel | Multiple Firewalls | 6 | 2026-12-16 | 1 | CVE-2022-0342 |
 | Apache | Struts | 6 | 2026-10-08 | 1 | CVE-2016-3081 |
 | Citrix | NetScaler | 6 | 2026-10-04 | 0 | CVE-2026-88779 |
 | Cisco | Catalyst SD-WAN Manager | 6 | 2026-09-30 | 0 | CVE-2026-76504 |
-| Apache | Tomcat | 6 | 2026-08-04 | 1 | CVE-2026-34486 |
 | Android | Framework | 6 | 2026-06-02 | 0 | CVE-2025-48595 |
 | Oracle | Fusion Middleware | 6 | 2025-11-21 | 1 | CVE-2025-61757 |
 | Arm | Mali Graphics Processing Unit (GPU) | 6 | 2023-07-07 | 0 | CVE-2021-29256 |
 | Zoho | ManageEngine | 6 | 2023-03-07 | 2 | CVE-2022-28810 |
 | Cisco | IOS XR | 6 | 2022-05-23 | 0 | CVE-2022-20821 |
 | Mozilla | Firefox and Thunderbird | 6 | 2022-05-23 | 0 | CVE-2019-11708 |
+| Apache | HTTP Server | 5 | 2026-12-16 | 2 | CVE-2024-38474 |
 | JetBrains | TeamCity | 5 | 2026-12-10 | 4 | CVE-2026-136858 |
 | Drupal | Core | 5 | 2026-11-27 | 1 | CVE-2026-136716 |
 | Adobe | Commerce and Magento Open Source | 5 | 2026-10-27 | 0 | CVE-2026-48356 |
@@ -63,9 +65,10 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Ivanti | Endpoint Manager (EPM) | 5 | 2026-03-09 | 0 | CVE-2026-1603 |
 | SolarWinds | Web Help Desk | 5 | 2026-03-09 | 1 | CVE-2025-26399 |
 | Apple | iOS and iPadOS | 5 | 2026-03-05 | 0 | CVE-2023-41974 |
-| Zyxel | Multiple Firewalls | 5 | 2024-12-03 | 1 | CVE-2024-11667 |
 | Mozilla | Firefox | 5 | 2024-10-15 | 1 | CVE-2024-9680 |
 | Cisco | Small Business RV160, RV260, RV340, and RV345 Series Routers | 5 | 2022-03-03 | 0 | CVE-2022-20708 |
+| F5 | BIG-IP | 4 | 2026-12-16 | 2 | CVE-2026-41225 |
+| Fortinet | FortiWeb | 4 | 2026-12-16 | 0 | CVE-2026-142383 |
 | Meta Platforms | WhatsApp | 4 | 2026-12-09 | 0 | CVE-2026-23871 |
 | Microsoft | .NET Framework | 4 | 2026-12-09 | 1 | CVE-2026-142748 |
 | OSGeo | GeoServer | 4 | 2026-11-27 | 0 | CVE-2026-129243 |
@@ -79,7 +82,6 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Craft CMS | Craft CMS | 4 | 2026-03-20 | 0 | CVE-2025-32432 |
 | RARLAB | WinRAR | 4 | 2025-12-09 | 3 | CVE-2025-6218 |
 | D-Link | Multiple Routers | 4 | 2025-12-08 | 1 | CVE-2022-37055 |
-| Apache | HTTP Server | 4 | 2025-05-01 | 2 | CVE-2024-38475 |
 | Fortinet | FortiOS and FortiProxy | 4 | 2025-03-18 | 4 | CVE-2025-24472 |
 | Cisco | Adaptive Security Appliance (ASA) | 4 | 2024-11-12 | 0 | CVE-2014-2120 |
 | Veeam | Backup & Replication | 4 | 2024-10-17 | 4 | CVE-2024-40711 |
@@ -98,6 +100,7 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Accellion | FTA | 4 | 2021-11-03 | 4 | CVE-2021-27104 |
 | Citrix | Application Delivery Controller (ADC), Gateway, and SD-WAN WANOP Appliance | 4 | 2021-11-03 | 1 | CVE-2020-8196 |
 | Microsoft | Open Management Infrastructure (OMI) | 4 | 2021-11-03 | 1 | CVE-2021-38649 |
+| Liferay | Portal and DXP | 3 | 2026-12-16 | 0 | CVE-2025-4576 |
 | Cisco | Secure Email Gateway | 3 | 2026-12-09 | 0 | CVE-2026-131530 |
 | Danfoss | AK-SM 800A Series | 3 | 2026-11-25 | 0 | CVE-2025-41450 |
 | Check Point | Multiple Products | 3 | 2026-11-13 | 0 | CVE-2026-123039 |
@@ -110,11 +113,9 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Ubiquiti | UniFi OS | 3 | 2026-06-23 | 0 | CVE-2026-34910 |
 | Apache | ActiveMQ | 3 | 2026-04-16 | 1 | CVE-2026-34197 |
 | Fortinet | FortiClient EMS | 3 | 2026-04-13 | 1 | CVE-2026-21643 |
-| F5 | BIG-IP | 3 | 2026-03-27 | 2 | CVE-2025-53521 |
 | Google | Chromium Skia | 3 | 2026-03-13 | 0 | CVE-2026-3909 |
 | SmarterTools | SmarterMail | 3 | 2026-02-05 | 3 | CVE-2026-24423 |
 | Sangoma | FreePBX | 3 | 2026-02-03 | 0 | CVE-2025-64328 |
-| Fortinet | FortiWeb | 3 | 2025-11-18 | 0 | CVE-2025-58034 |
 | Dassault Systèmes | DELMIA Apriso | 3 | 2025-10-28 | 0 | CVE-2025-6205 |
 | CrushFTP | CrushFTP | 3 | 2025-07-22 | 2 | CVE-2025-54309 |
 | Rails | Ruby on Rails | 3 | 2025-07-07 | 0 | CVE-2019-5418 |
@@ -142,6 +143,7 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | IBM | Data Risk Manager | 3 | 2021-11-03 | 0 | CVE-2020-4430 |
 | SaltStack | Salt | 3 | 2021-11-03 | 0 | CVE-2020-16846 |
 | SonicWall | SonicWall Email Security | 3 | 2021-11-03 | 3 | CVE-2021-20023 |
+| Veeam | Service Provider Console | 2 | 2026-12-16 | 0 | CVE-2026-58073 |
 | Broadcom | VMware vCenter Server | 2 | 2026-12-15 | 0 | CVE-2026-123903 |
 | F5 | BIG-IP APM | 2 | 2026-12-09 | 0 | CVE-2026-145717 |
 | Ping Identity | PingIDM | 2 | 2026-12-04 | 0 | CVE-2026-80326 |
@@ -246,6 +248,14 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Trend Micro | Apex One, Apex One as a Service, and Worry-Free Business Security | 2 | 2021-11-03 | 0 | CVE-2021-36742 |
 | Unraid | Unraid | 2 | 2021-11-03 | 0 | CVE-2020-5849 |
 | vBulletin | vBulletin | 2 | 2021-11-03 | 0 | CVE-2020-17496 |
+| ADOdb | ADOdb | 1 | 2026-12-16 | 0 | CVE-2025-46337 |
+| Adobe | Experience Manager | 1 | 2026-12-16 | 0 | CVE-2025-54249 |
+| Argo Project | Argo CD | 1 | 2026-12-16 | 0 | CVE-2024-37152 |
+| Cisco | Secure Firewall Adaptive Security Appliance (ASA) Software and Secure Firewall Threat Defense (FTD) Software | 1 | 2026-12-16 | 0 | CVE-2026-131524 |
+| Claris | FileMaker Server | 1 | 2026-12-16 | 0 | CVE-2026-86934 |
+| Grafana | Grafana | 1 | 2026-12-16 | 0 | CVE-2025-4123 |
+| SAP | NetWeaver AS ABAP and ABAP Platform | 1 | 2026-12-16 | 0 | CVE-2026-120017 |
+| Vercel | Next.js | 1 | 2026-12-16 | 0 | CVE-2025-29927 |
 | ONLYOFFICE | Workspace | 1 | 2026-12-15 | 0 | CVE-2026-142119 |
 | Vite | Vite | 1 | 2026-12-11 | 0 | CVE-2026-140097 |
 | Fortinet | FortiAnalyzer and FortiManager | 1 | 2026-12-10 | 0 | CVE-2026-147577 |
