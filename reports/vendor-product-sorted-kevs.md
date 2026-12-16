@@ -1,6 +1,6 @@
 # KEV Vulnerabilities by Vendor and Product
 
-Generated: 2026-12-15T16:04:03Z
+Generated: 2026-12-16T15:02:49Z
 
 One row per vendor/product pair, with product names normalized via `bin/product-aliases.json`. Sorted by KEV count (highest first), then by most recent date added.
 
@@ -116,7 +116,7 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Sangoma | FreePBX | 3 | 2026-02-03 | 0 | CVE-2025-64328 |
 | Fortinet | FortiWeb | 3 | 2025-11-18 | 0 | CVE-2025-58034 |
 | Dassault Systèmes | DELMIA Apriso | 3 | 2025-10-28 | 0 | CVE-2025-6205 |
-| CrushFTP | CrushFTP | 3 | 2025-07-22 | 1 | CVE-2025-54309 |
+| CrushFTP | CrushFTP | 3 | 2025-07-22 | 2 | CVE-2025-54309 |
 | Rails | Ruby on Rails | 3 | 2025-07-07 | 0 | CVE-2019-5418 |
 | TeleMessage | TM SGNL | 3 | 2025-07-01 | 0 | CVE-2025-48928 |
 | VMware | ESXi | 3 | 2025-03-04 | 3 | CVE-2025-22225 |
@@ -142,6 +142,7 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | IBM | Data Risk Manager | 3 | 2021-11-03 | 0 | CVE-2020-4430 |
 | SaltStack | Salt | 3 | 2021-11-03 | 0 | CVE-2020-16846 |
 | SonicWall | SonicWall Email Security | 3 | 2021-11-03 | 3 | CVE-2021-20023 |
+| Broadcom | VMware vCenter Server | 2 | 2026-12-15 | 0 | CVE-2026-123903 |
 | F5 | BIG-IP APM | 2 | 2026-12-09 | 0 | CVE-2026-145717 |
 | Ping Identity | PingIDM | 2 | 2026-12-04 | 0 | CVE-2026-80326 |
 | Rejetto | HTTP File Server (HFS) | 2 | 2026-11-30 | 0 | CVE-2026-61500 |
@@ -245,6 +246,7 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Trend Micro | Apex One, Apex One as a Service, and Worry-Free Business Security | 2 | 2021-11-03 | 0 | CVE-2021-36742 |
 | Unraid | Unraid | 2 | 2021-11-03 | 0 | CVE-2020-5849 |
 | vBulletin | vBulletin | 2 | 2021-11-03 | 0 | CVE-2020-17496 |
+| ONLYOFFICE | Workspace | 1 | 2026-12-15 | 0 | CVE-2026-142119 |
 | Vite | Vite | 1 | 2026-12-11 | 0 | CVE-2026-140097 |
 | Fortinet | FortiAnalyzer and FortiManager | 1 | 2026-12-10 | 0 | CVE-2026-147577 |
 | F5 | AI Guardrails and Red Team | 1 | 2026-12-09 | 0 | CVE-2026-144435 |
@@ -354,7 +356,6 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Notepad++ | Notepad++ | 1 | 2026-02-12 | 0 | CVE-2025-15556 |
 | React Native Community | CLI | 1 | 2026-02-05 | 0 | CVE-2025-11953 |
 | GNU | InetUtils | 1 | 2026-01-26 | 0 | CVE-2026-24061 |
-| Broadcom | VMware vCenter Server | 1 | 2026-01-23 | 0 | CVE-2024-37079 |
 | Prettier | eslint-config-prettier | 1 | 2026-01-22 | 0 | CVE-2025-54313 |
 | Versa | Concerto | 1 | 2026-01-22 | 0 | CVE-2025-34026 |
 | Vite | Vitejs | 1 | 2026-01-22 | 0 | CVE-2025-31125 |
@@ -502,7 +503,7 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | SolarView | Compact | 1 | 2023-07-13 | 0 | CVE-2022-29303 |
 | Netwrix | Auditor | 1 | 2023-07-11 | 1 | CVE-2022-31199 |
 | D-Link | DWL-2600AP Access Point | 1 | 2023-06-29 | 0 | CVE-2019-20500 |
-| VMware | Tools | 1 | 2023-06-23 | 0 | CVE-2023-20867 |
+| VMware | Tools | 1 | 2023-06-23 | 1 | CVE-2023-20867 |
 | Mozilla | Firefox, Firefox ESR, and Thunderbird | 1 | 2023-06-22 | 0 | CVE-2016-9079 |
 | VMware | Aria Operations for Networks | 1 | 2023-06-22 | 0 | CVE-2023-20887 |
 | Fortinet | FortiOS and FortiProxy SSL-VPN | 1 | 2023-06-13 | 1 | CVE-2023-27997 |
