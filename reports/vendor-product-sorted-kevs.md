@@ -1,12 +1,12 @@
 # KEV Vulnerabilities by Vendor and Product
 
-Generated: 2026-12-16T21:23:25Z
+Generated: 2026-12-17T14:50:15Z
 
 One row per vendor/product pair, with product names normalized via `bin/product-aliases.json`. Sorted by KEV count (highest first), then by most recent date added.
 
 | Vendor | Product | KEV Count | Latest Date Added | Ransomware KEVs | Most Recently Added CVE |
 | --- | --- | ---: | --- | ---: | --- |
-| Microsoft | Windows | 176 | 2026-12-10 | 49 | CVE-2026-105519 |
+| Microsoft | Windows | 177 | 2026-12-16 | 49 | CVE-2026-145705 |
 | Apple | Multiple Products | 57 | 2026-12-16 | 0 | CVE-2022-32793 |
 | Google | Chromium V8 | 41 | 2026-09-09 | 0 | CVE-2026-87491 |
 | Microsoft | Internet Explorer | 36 | 2026-05-20 | 6 | CVE-2010-0806 |
