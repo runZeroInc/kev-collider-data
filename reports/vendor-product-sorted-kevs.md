@@ -1,6 +1,6 @@
 # KEV Vulnerabilities by Vendor and Product
 
-Generated: 2026-12-17T14:50:15Z
+Generated: 2026-12-18T19:41:24Z
 
 One row per vendor/product pair, with product names normalized via `bin/product-aliases.json`. Sorted by KEV count (highest first), then by most recent date added.
 
@@ -42,6 +42,7 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Cisco | Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD) | 7 | 2024-10-24 | 3 | CVE-2024-20481 |
 | Oracle | Java SE | 7 | 2022-03-28 | 4 | CVE-2013-2465 |
 | Ivanti | Pulse Connect Secure | 7 | 2021-11-03 | 2 | CVE-2021-22900 |
+| Drupal | Core | 6 | 2026-12-17 | 1 | CVE-2026-154269 |
 | Zyxel | Multiple Firewalls | 6 | 2026-12-16 | 1 | CVE-2022-0342 |
 | Apache | Struts | 6 | 2026-10-08 | 1 | CVE-2016-3081 |
 | Citrix | NetScaler | 6 | 2026-10-04 | 0 | CVE-2026-88779 |
@@ -54,7 +55,6 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Mozilla | Firefox and Thunderbird | 6 | 2022-05-23 | 0 | CVE-2019-11708 |
 | Apache | HTTP Server | 5 | 2026-12-16 | 2 | CVE-2024-38474 |
 | JetBrains | TeamCity | 5 | 2026-12-10 | 4 | CVE-2026-136858 |
-| Drupal | Core | 5 | 2026-11-27 | 1 | CVE-2026-136716 |
 | Adobe | Commerce and Magento Open Source | 5 | 2026-10-27 | 0 | CVE-2026-48356 |
 | Plex | Media Server | 5 | 2026-10-20 | 0 | CVE-2026-96656 |
 | MikroTik | RouterOS | 5 | 2026-09-25 | 0 | CVE-2026-67279 |
@@ -248,6 +248,8 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Trend Micro | Apex One, Apex One as a Service, and Worry-Free Business Security | 2 | 2021-11-03 | 0 | CVE-2021-36742 |
 | Unraid | Unraid | 2 | 2021-11-03 | 0 | CVE-2020-5849 |
 | vBulletin | vBulletin | 2 | 2021-11-03 | 0 | CVE-2020-17496 |
+| Barracuda Networks | Email Security Gateway (ESG) | 1 | 2026-12-17 | 0 | CVE-2026-151754 |
+| Ping Identity | PingAM | 1 | 2026-12-17 | 0 | CVE-2026-133146 |
 | ADOdb | ADOdb | 1 | 2026-12-16 | 0 | CVE-2025-46337 |
 | Adobe | Experience Manager | 1 | 2026-12-16 | 0 | CVE-2025-54249 |
 | Argo Project | Argo CD | 1 | 2026-12-16 | 0 | CVE-2024-37152 |
