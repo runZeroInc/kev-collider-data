@@ -1,6 +1,6 @@
 # KEV Vulnerabilities by Vendor and Product
 
-Generated: 2026-12-18T19:41:24Z
+Generated: 2026-12-19T18:36:52Z
 
 One row per vendor/product pair, with product names normalized via `bin/product-aliases.json`. Sorted by KEV count (highest first), then by most recent date added.
 
@@ -20,6 +20,7 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Synacor | Zimbra Collaboration Suite (ZCS) | 17 | 2026-08-21 | 5 | CVE-2026-73570 |
 | Adobe | ColdFusion | 16 | 2026-07-07 | 3 | CVE-2026-48282 |
 | Microsoft | SharePoint | 15 | 2026-09-25 | 8 | CVE-2026-65660 |
+| Mitel | MiCollab | 14 | 2026-12-18 | 2 | CVE-2026-155117 |
 | Palo Alto Networks | PAN-OS | 14 | 2026-12-10 | 6 | CVE-2026-0342 |
 | Samsung | Mobile Devices | 13 | 2025-11-10 | 0 | CVE-2025-21042 |
 | Cisco | IOS | 12 | 2026-07-13 | 0 | CVE-2008-4128 |
@@ -33,7 +34,6 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Apple | macOS | 8 | 2026-08-18 | 0 | CVE-2026-65400 |
 | Apple | iOS | 8 | 2022-12-14 | 0 | CVE-2022-42856 |
 | Apache | Tomcat | 7 | 2026-12-16 | 1 | CVE-2023-45648 |
-| Mitel | MiCollab | 7 | 2026-11-25 | 2 | CVE-2026-133324 |
 | Fortinet | Multiple Products | 7 | 2026-10-16 | 1 | CVE-2025-61624 |
 | Citrix | NetScaler ADC and NetScaler Gateway | 7 | 2026-08-26 | 3 | CVE-2026-8452 |
 | Ivanti | Endpoint Manager Mobile (EPMM) | 7 | 2026-05-07 | 1 | CVE-2026-6973 |
@@ -100,6 +100,7 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Accellion | FTA | 4 | 2021-11-03 | 4 | CVE-2021-27104 |
 | Citrix | Application Delivery Controller (ADC), Gateway, and SD-WAN WANOP Appliance | 4 | 2021-11-03 | 1 | CVE-2020-8196 |
 | Microsoft | Open Management Infrastructure (OMI) | 4 | 2021-11-03 | 1 | CVE-2021-38649 |
+| Acronis | Acronis Backup | 3 | 2026-12-18 | 0 | CVE-2026-152079 |
 | Liferay | Portal and DXP | 3 | 2026-12-16 | 0 | CVE-2025-4576 |
 | Cisco | Secure Email Gateway | 3 | 2026-12-09 | 0 | CVE-2026-131530 |
 | Danfoss | AK-SM 800A Series | 3 | 2026-11-25 | 0 | CVE-2025-41450 |
@@ -146,7 +147,6 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Veeam | Service Provider Console | 2 | 2026-12-16 | 0 | CVE-2026-58073 |
 | Broadcom | VMware vCenter Server | 2 | 2026-12-15 | 0 | CVE-2026-123903 |
 | F5 | BIG-IP APM | 2 | 2026-12-09 | 0 | CVE-2026-145717 |
-| Ping Identity | PingIDM | 2 | 2026-12-04 | 0 | CVE-2026-80326 |
 | Rejetto | HTTP File Server (HFS) | 2 | 2026-11-30 | 0 | CVE-2026-61500 |
 | Broadcom | VMware vCenter | 2 | 2026-11-20 | 1 | CVE-2026-123890 |
 | IBM | Aspera Faspex | 2 | 2026-11-09 | 1 | CVE-2026-123218 |
@@ -248,6 +248,7 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Trend Micro | Apex One, Apex One as a Service, and Worry-Free Business Security | 2 | 2021-11-03 | 0 | CVE-2021-36742 |
 | Unraid | Unraid | 2 | 2021-11-03 | 0 | CVE-2020-5849 |
 | vBulletin | vBulletin | 2 | 2021-11-03 | 0 | CVE-2020-17496 |
+| Mitel | MiCollab and MiVoice | 1 | 2026-12-18 | 0 | CVE-2026-146868 |
 | Barracuda Networks | Email Security Gateway (ESG) | 1 | 2026-12-17 | 0 | CVE-2026-151754 |
 | Ping Identity | PingAM | 1 | 2026-12-17 | 0 | CVE-2026-133146 |
 | ADOdb | ADOdb | 1 | 2026-12-16 | 0 | CVE-2025-46337 |
@@ -263,7 +264,6 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Fortinet | FortiAnalyzer and FortiManager | 1 | 2026-12-10 | 0 | CVE-2026-147577 |
 | F5 | AI Guardrails and Red Team | 1 | 2026-12-09 | 0 | CVE-2026-144435 |
 | Microsoft | Azure API Management (APIM) | 1 | 2026-12-04 | 0 | CVE-2026-139934 |
-| Acronis | Acronis Backup | 1 | 2026-12-03 | 0 | CVE-2026-87887 |
 | TYPO3 | TYPO3 CMS | 1 | 2026-11-30 | 0 | CVE-2026-125160 |
 | Hewlett Packard Enterprise (HPE) | Juniper Session Smart Conductor and Session Smart Router | 1 | 2026-11-25 | 0 | CVE-2026-103406 |
 | Vates | Xen Orchestra | 1 | 2026-11-25 | 0 | CVE-2026-133469 |
