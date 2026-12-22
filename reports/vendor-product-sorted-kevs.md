@@ -1,6 +1,6 @@
 # KEV Vulnerabilities by Vendor and Product
 
-Generated: 2026-12-21T17:43:54Z
+Generated: 2026-12-22T17:34:21Z
 
 One row per vendor/product pair, with product names normalized via `bin/product-aliases.json`. Sorted by KEV count (highest first), then by most recent date added.
 
@@ -121,6 +121,7 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | CrushFTP | CrushFTP | 3 | 2025-07-22 | 2 | CVE-2025-54309 |
 | Rails | Ruby on Rails | 3 | 2025-07-07 | 0 | CVE-2019-5418 |
 | TeleMessage | TM SGNL | 3 | 2025-07-01 | 0 | CVE-2025-48928 |
+| SonicWall | SMA100 Appliances | 3 | 2025-05-01 | 1 | CVE-2023-44221 |
 | VMware | ESXi | 3 | 2025-03-04 | 3 | CVE-2025-22225 |
 | SonicWall | SonicOS | 3 | 2025-02-18 | 3 | CVE-2024-53704 |
 | Apache | OFBiz | 3 | 2025-02-04 | 0 | CVE-2024-45195 |
@@ -181,7 +182,6 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | SysAid | SysAid On-Prem | 2 | 2025-07-22 | 0 | CVE-2025-2776 |
 | D-Link | DIR-859 Router | 2 | 2025-06-25 | 0 | CVE-2024-0769 |
 | GeoVision | Multiple Devices | 2 | 2025-05-07 | 0 | CVE-2024-6047 |
-| SonicWall | SMA100 Appliances | 2 | 2025-05-01 | 0 | CVE-2023-44221 |
 | Ivanti | Connect Secure, Policy Secure, and ZTA Gateways | 2 | 2025-04-04 | 2 | CVE-2025-22457 |
 | Google | Chromium Mojo | 2 | 2025-03-27 | 0 | CVE-2025-2783 |
 | Sitecore | CMS and Experience Platform (XP) | 2 | 2025-03-26 | 0 | CVE-2019-9875 |
@@ -655,7 +655,6 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Microsoft | SMBv3 | 1 | 2022-02-10 | 1 | CVE-2020-0796 |
 | Grandstream | UCM6200 | 1 | 2022-01-28 | 0 | CVE-2020-5722 |
 | Intel | Active Management Technology (AMT), Small Business Technology (SBT), and Standard Manageability | 1 | 2022-01-28 | 0 | CVE-2017-5689 |
-| SonicWall | SMA 100 Appliances | 1 | 2022-01-28 | 1 | CVE-2021-20038 |
 | Apache | Struts 2 | 1 | 2022-01-21 | 0 | CVE-2012-0391 |
 | Apache | Airflow | 1 | 2022-01-18 | 0 | CVE-2020-11978 |
 | Apache | Airflow's Experimental API | 1 | 2022-01-18 | 0 | CVE-2020-13927 |
