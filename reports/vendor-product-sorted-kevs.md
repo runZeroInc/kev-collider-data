@@ -1,6 +1,6 @@
 # KEV Vulnerabilities by Vendor and Product
 
-Generated: 2026-12-22T17:34:21Z
+Generated: 2026-12-22T22:29:06Z
 
 One row per vendor/product pair, with product names normalized via `bin/product-aliases.json`. Sorted by KEV count (highest first), then by most recent date added.
 
@@ -42,6 +42,7 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Cisco | Adaptive Security Appliance (ASA) and Firepower Threat Defense (FTD) | 7 | 2024-10-24 | 3 | CVE-2024-20481 |
 | Oracle | Java SE | 7 | 2022-03-28 | 4 | CVE-2013-2465 |
 | Ivanti | Pulse Connect Secure | 7 | 2021-11-03 | 2 | CVE-2021-22900 |
+| Apple | iOS and iPadOS | 6 | 2026-12-22 | 0 | CVE-2026-145459 |
 | Drupal | Core | 6 | 2026-12-17 | 1 | CVE-2026-154269 |
 | Zyxel | Multiple Firewalls | 6 | 2026-12-16 | 1 | CVE-2022-0342 |
 | Apache | Struts | 6 | 2026-10-08 | 1 | CVE-2016-3081 |
@@ -64,7 +65,6 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Microsoft | Defender | 5 | 2026-05-20 | 2 | CVE-2026-45498 |
 | Ivanti | Endpoint Manager (EPM) | 5 | 2026-03-09 | 0 | CVE-2026-1603 |
 | SolarWinds | Web Help Desk | 5 | 2026-03-09 | 1 | CVE-2025-26399 |
-| Apple | iOS and iPadOS | 5 | 2026-03-05 | 0 | CVE-2023-41974 |
 | Mozilla | Firefox | 5 | 2024-10-15 | 1 | CVE-2024-9680 |
 | Cisco | Small Business RV160, RV260, RV340, and RV345 Series Routers | 5 | 2022-03-03 | 0 | CVE-2022-20708 |
 | F5 | BIG-IP | 4 | 2026-12-16 | 2 | CVE-2026-41225 |
@@ -248,6 +248,7 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | Trend Micro | Apex One, Apex One as a Service, and Worry-Free Business Security | 2 | 2021-11-03 | 0 | CVE-2021-36742 |
 | Unraid | Unraid | 2 | 2021-11-03 | 0 | CVE-2020-5849 |
 | vBulletin | vBulletin | 2 | 2021-11-03 | 0 | CVE-2020-17496 |
+| ServiceNow | ServiceNow AI Platform | 1 | 2026-12-22 | 0 | CVE-2026-138442 |
 | Mitel | MiCollab and MiVoice | 1 | 2026-12-18 | 0 | CVE-2026-146868 |
 | Barracuda Networks | Email Security Gateway (ESG) | 1 | 2026-12-17 | 0 | CVE-2026-151754 |
 | Ping Identity | PingAM | 1 | 2026-12-17 | 0 | CVE-2026-133146 |
