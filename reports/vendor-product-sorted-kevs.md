@@ -1,6 +1,6 @@
 # KEV Vulnerabilities by Vendor and Product
 
-Generated: 2026-12-22T22:29:06Z
+Generated: 2026-12-24T18:18:24Z
 
 One row per vendor/product pair, with product names normalized via `bin/product-aliases.json`. Sorted by KEV count (highest first), then by most recent date added.
 
@@ -145,6 +145,8 @@ One row per vendor/product pair, with product names normalized via `bin/product-
 | IBM | Data Risk Manager | 3 | 2021-11-03 | 0 | CVE-2020-4430 |
 | SaltStack | Salt | 3 | 2021-11-03 | 0 | CVE-2020-16846 |
 | SonicWall | SonicWall Email Security | 3 | 2021-11-03 | 3 | CVE-2021-20023 |
+| Quantum | CatDV | 2 | 2026-12-23 | 0 | CVE-2026-156442 |
+| Six Apart | Movable Type | 2 | 2026-12-23 | 0 | CVE-2026-144980 |
 | Veeam | Service Provider Console | 2 | 2026-12-16 | 0 | CVE-2026-58073 |
 | Broadcom | VMware vCenter Server | 2 | 2026-12-15 | 0 | CVE-2026-123903 |
 | F5 | BIG-IP APM | 2 | 2026-12-09 | 0 | CVE-2026-145717 |
